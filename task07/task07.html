@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人知识库 - Task07</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <div class="bar">
+    <div class="logo-container">
+      <a class="logo">惠惠惠的个人知识库</a>
+    </div>
+  </div>
+
+  <!-- 主容器 -->
+  <div class="container">
+    <!-- 左侧菜单 -->
+    <div class="catalog">
+      <h2>知识目录</h2>
+      <ul id="catalog-list">
+        <!-- JavaScript 会在这里插入菜单项 -->
+      </ul>
+    </div>
+
+    <!-- 右侧内容区 -->
+    <div class="content">
+      <!-- 面包屑导航 -->
+      <div class="crumbs"></div>
+      
+      <!-- 内容主体 -->
+      <div class="content-main">
+        <div class="content-display-area">
+          <!-- JavaScript 会在这里插入文章内容 -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 提示框（鼠标悬停显示日期） -->
+  <div class="tooltip"></div>
+
+  <!-- 引入编译后的 JavaScript -->
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
